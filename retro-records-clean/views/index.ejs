@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Retro Records</title>
+</head>
+<body>
+  <h1>Welcome to Retro Records (vulnerable demo)</h1>
+  <h2>Products</h2>
+  <ul>
+    <% products.forEach(function(product){ %>
+      <li><b><%= product.name %></b> - $<%= product.price %> : <%= product.description %></li>
+    <% }) %>
+  </ul>
+  <h2>Login</h2>
+  <form method="POST" action="/login">
+    Username: <input type="text" name="username"><br>
+    Password: <input type="password" name="password"><br>
+    <input type="submit" value="Login">
+  </form>
+  <h2>Upload a File</h2>
+  <form method="POST" action="/upload" enctype="multipart/form-data">
+    <input type="file" name="file">
+    <input type="submit" value="Upload">
+  </form>
+</body>
+</html>
